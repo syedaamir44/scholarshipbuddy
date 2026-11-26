@@ -257,3 +257,53 @@ footer{background:var(--navy); color:rgba(248,245,238,0.62); padding:54px 0 28px
   .eyebrow{font-size:0.66rem;}
   .wrap{padding:0 16px;}
 }
+
+/* ---------- Merged from the original Scholarship Buddy site ---------- */
+.muted-sm{color:var(--muted); font-size:0.88rem; margin:4px 0 16px;}
+.stage-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:24px; align-items:start;}
+@media (max-width:860px){ .stage-grid{grid-template-columns:1fr;} }
+.stage-list-card, .lead-card{background:#fff; border:1px solid var(--line); border-radius:12px; padding:24px;}
+.stage-list-card h4, .lead-card h4{font-size:1.1rem; color:var(--navy);}
+.lead-card{background:var(--navy); color:var(--paper-2);}
+.lead-card h4{color:var(--paper-2); margin-bottom:16px;}
+.lead-card .eyebrow{color:var(--marigold); margin-bottom:8px;}
+.stage-list{list-style:none; padding:0; margin:0 0 18px; display:grid; gap:10px;}
+.stage-list li{border:1px solid var(--line); background:var(--paper-2); border-radius:8px; padding:12px 14px; display:flex; justify-content:space-between; gap:12px; align-items:flex-start;}
+.stage-list .n{font-weight:700; color:var(--ink-text); font-size:0.92rem;}
+.stage-list .t{color:var(--muted); font-size:0.78rem; margin-top:3px;}
+.stage-list .d{background:rgba(63,143,107,0.12); color:var(--green); font-size:0.72rem; font-weight:700; padding:3px 8px; border-radius:20px; white-space:nowrap;}
+.btn-outline{padding:10px 18px; border:1px solid var(--navy); border-radius:6px; background:transparent; color:var(--navy); font-weight:700; font-size:0.85rem; cursor:pointer;}
+.btn-outline:hover{background:var(--navy); color:#fff;}
+.lead-form{display:grid; gap:10px;}
+.lead-form input, .lead-form select, .lead-form textarea{width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:6px; font:inherit; font-size:0.9rem; background:#fff; color:var(--ink-text);}
+.lead-form input:focus, .lead-form select:focus, .lead-form textarea:focus{outline:2px solid var(--green-bright); outline-offset:0; border-color:transparent;}
+.lead-form .btn{justify-content:center; width:100%;}
+.lead-form .btn[disabled]{opacity:0.6; cursor:wait;}
+.form-row{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+@media (max-width:520px){ .form-row{grid-template-columns:1fr;} }
+.form-msg{margin:2px 0 0; font-size:0.85rem; min-height:1.2em;}
+.form-msg.ok{color:var(--green-bright);}
+.form-msg.err{color:#d9534f;}
+.modal-box .form-msg.ok{color:var(--green);}
+.lead-card .form-msg.err{color:#ffb4a8;}
+.form-done{text-align:center; padding:18px 6px;}
+.form-done .tick{width:52px; height:52px; border-radius:50%; background:var(--green); color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.4rem; margin:0 auto 12px;}
+.lead-card .form-done h4{margin-bottom:6px;}
+.journey-3{grid-template-columns:repeat(3,1fr);}
+@media (max-width:900px){ .journey-3{grid-template-columns:1fr;} }
+.journey-cta{margin-top:28px;}
+.about-grid{display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:center;}
+@media (max-width:860px){ .about-grid{grid-template-columns:1fr; gap:28px;} }
+.about-img{width:100%; height:100%; max-height:440px; object-fit:cover; border-radius:12px; box-shadow:var(--shadow);}
+.vm-card{border-left:3px solid var(--marigold); background:#fff; border-radius:0 10px 10px 0; padding:14px 18px; margin-top:12px; border-top:1px solid var(--line); border-right:1px solid var(--line); border-bottom:1px solid var(--line);}
+.vm-card h4{font-size:1rem; color:var(--navy); margin-bottom:4px;}
+.vm-card p{margin:0; color:var(--muted); font-size:0.9rem; line-height:1.55;}
+.events-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px;}
+@media (max-width:800px){ .events-grid{grid-template-columns:1fr;} }
+.event-card{background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px;}
+.event-card .when{font-family:'IBM Plex Mono'; font-size:0.78rem; color:var(--green); font-weight:600; margin-bottom:6px;}
+.event-card h4{font-size:1.02rem; color:var(--ink-text);}
+.events-empty{grid-column:1/-1; background:#fff; border:1px dashed var(--line); border-radius:10px; padding:22px; color:var(--muted); font-size:0.92rem;}
+.foot-loc{display:block; font-size:0.85rem; color:rgba(248,245,238,0.65); padding:5px 0;}
+.ledger-item .num{font-size:1.25rem;}
+@media (max-width:640px){ .ledger-item .num{font-size:1.05rem;} .stage-list-card, .lead-card{padding:18px;} }

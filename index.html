@@ -15,12 +15,13 @@
   <div class="nav-inner">
     <a class="brand" href="#top"><span class="mark">SB</span>ScholarshipBuddy</a>
     <div class="nav-links" id="navLinks">
-      <a href="#explore">Explore Opportunities</a>
-      <a href="#journey">How It Works</a>
-      <a href="#dashboard">Dashboard</a>
+      <a href="#stages">Stages</a>
+      <a href="#explore">Scholarship List</a>
+      <a href="#journey">Guidance</a>
+      <a href="#about">About</a>
+      <a href="#events">Events</a>
       <a href="#parents">For Parents</a>
-      <a href="#guidance">Guidance</a>
-      <button class="nav-cta" data-scroll="#explore">Get Started</button>
+      <button class="nav-cta" data-lead="Navbar CTA">Scholarship Guidance</button>
     </div>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
   </div>
@@ -33,13 +34,13 @@
       <h1>You did the hard part.<br>Let's find the <em>funding.</em></h1>
       <p class="lede">ScholarshipBuddy matches your profile to verified scholarships, fellowships, grants, loans and internships — in India and abroad — then helps you apply, track, and actually receive the money, without missing a single deadline.</p>
       <div class="hero-actions">
-        <button class="btn btn-primary" data-scroll="#explore">Find my scholarships</button>
-        <button class="btn btn-ghost" data-scroll="#journey">See how it works</button>
+        <button class="btn btn-primary" data-scroll="#stages">Explore Scholarships</button>
+        <button class="btn btn-ghost" data-lead="Hero Expert Help">Apply with Expert Help</button>
       </div>
       <div class="hero-meta">
-        <div><b>2,400+</b>verified opportunities</div>
-        <div><b>₹120Cr+</b>tracked in disbursements</div>
-        <div><b>School → PhD</b>every level covered</div>
+        <div><b>10,000+</b>students supported</div>
+        <div><b>200+</b>active scholarships</div>
+        <div><b>50+</b>guidance experts</div>
       </div>
     </div>
     <div class="matchcard">
@@ -68,12 +69,57 @@
 
 <div class="ledger">
   <div class="wrap ledger-inner">
-    <div class="ledger-item"><div class="num">18</div><div class="lbl">Days to the nearest deadline</div></div>
-    <div class="ledger-item"><div class="num">6</div><div class="lbl">New matches this week</div></div>
-    <div class="ledger-item"><div class="num">4</div><div class="lbl">Documents ready to reuse</div></div>
-    <div class="ledger-item"><div class="num">96%</div><div class="lbl">Average provider trust score</div></div>
+    <div class="ledger-item"><div class="num">Daily</div><div class="lbl">Verified scholarship updates</div></div>
+    <div class="ledger-item"><div class="num">200+</div><div class="lbl">Active scholarships</div></div>
+    <div class="ledger-item"><div class="num">School → Abroad</div><div class="lbl">Every education stage covered</div></div>
+    <div class="ledger-item"><div class="num">Till claiming</div><div class="lbl">Support until you receive funds</div></div>
   </div>
 </div>
+
+<!-- STAGES -->
+<section id="stages">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Scholarships for every stage</div>
+      <h2>Scholarships for Every Stage</h2>
+      <p>Choose your level and explore scholarships that match your education stage.</p>
+    </div>
+    <div class="tier-tabs stage-tabs">
+      <button class="tier-tab stage-tab active" data-stage="school">School</button>
+      <button class="tier-tab stage-tab" data-stage="pre">Pre-University</button>
+      <button class="tier-tab stage-tab" data-stage="grad">Graduate</button>
+      <button class="tier-tab stage-tab" data-stage="post">Post Graduate</button>
+      <button class="tier-tab stage-tab" data-stage="abroad">Abroad</button>
+    </div>
+    <div class="stage-grid">
+      <div class="stage-list-card">
+        <h4>Scholarship List for Selected Stage</h4>
+        <p class="muted-sm">Updated opportunities based on the option selected above.</p>
+        <ul id="stageList" class="stage-list"></ul>
+        <button class="btn-outline" data-scroll="#explore">View 200+ Scholarships</button>
+      </div>
+      <div class="lead-card">
+        <div class="eyebrow">Student Guidance Form</div>
+        <h4>Get Personalized Scholarship Support</h4>
+        <form class="lead-form" data-source="Category Guidance Form" novalidate>
+          <input name="name" type="text" placeholder="Student Name" required maxlength="120">
+          <input name="mobile" type="tel" placeholder="Mobile Number" required inputmode="numeric" maxlength="15">
+          <input name="email" type="email" placeholder="Email Address" maxlength="200">
+          <select name="stage">
+              <option value="">Select Education Stage</option>
+              <option>School</option>
+              <option>Pre-University</option>
+              <option>Graduate</option>
+              <option>Post Graduate</option>
+              <option>Abroad</option>
+          </select>
+          <button type="submit" class="btn btn-primary">Get Scholarship Guidance</button>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- EXPLORE -->
 <section id="explore">
@@ -103,32 +149,28 @@
 <section id="journey" class="light-on-dark">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow journey-eyebrow">From draft to disbursed</div>
-      <h2>Four steps. No guesswork at any of them.</h2>
-      <p>Every application moves through the same tracked stages, so you always know exactly where things stand and what happens next.</p>
+      <div class="eyebrow journey-eyebrow">Guidance Process</div>
+      <h2>How Our Guidance Works</h2>
+      <p>From eligibility check to final claiming, step by step.</p>
     </div>
-    <div class="journey">
+    <div class="journey journey-3">
       <div class="journey-step" data-step="1">
         <div class="jnum">1</div>
-        <h4>Draft</h4>
-        <p>Reuse documents you've already uploaded — no digging through folders the night before a deadline.</p>
+        <h4>Eligibility Check</h4>
+        <p>We analyse your profile.</p>
       </div>
       <div class="journey-step" data-step="2">
         <div class="jnum">2</div>
-        <h4>Applied</h4>
-        <p>You get a confirmation the moment it's submitted. Reminders switch off; status alerts switch on.</p>
+        <h4>Document Support</h4>
+        <p>We guide you step by step.</p>
       </div>
       <div class="journey-step" data-step="3">
         <div class="jnum">3</div>
-        <h4>Under Review</h4>
-        <p>See how long this provider usually takes to decide, so waiting doesn't feel like guessing.</p>
-      </div>
-      <div class="journey-step" data-step="4">
-        <div class="jnum">4</div>
-        <h4>Disbursed</h4>
-        <p>Amount, date, and reference number — logged clearly enough for you and your parents to see.</p>
+        <h4>Application &amp; Claiming</h4>
+        <p>We help till you receive funds.</p>
       </div>
     </div>
+    <div class="journey-cta"><button class="btn btn-primary" data-lead="Guidance Section CTA">Start Guidance</button></div>
   </div>
 </section>
 
@@ -187,6 +229,34 @@
       <li><span class="n">03</span><span class="txt"><b>Money is tracked, not just promised</b><span>We log whether an approved scholarship was actually disbursed — and show it, publicly.</span></span></li>
       <li><span class="n">04</span><span class="txt"><b>Problems get flagged automatically</b><span>Approvals that never turn into payments are reviewed by our team, not left to chance.</span></span></li>
     </ul>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about-grid">
+    <img class="about-img" src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1200&auto=format&fit=crop" alt="Students discussing scholarships" loading="lazy">
+    <div>
+      <div class="section-head" style="margin-bottom:20px;">
+        <div class="eyebrow">About us</div>
+        <h2>About Scholarship Buddy</h2>
+        <p>Scholarship Buddy is built for students who need clear and trusted scholarship information. We bring all opportunities - from school level to international studies - in one place, with simple guidance and real support.</p>
+      </div>
+      <div class="vm-card"><h4>Our Vision</h4><p>To make scholarships easy to find and accessible to every student in India.</p></div>
+      <div class="vm-card"><h4>Our Mission</h4><p>To provide verified updates, timely reminders, and affordable expert support from application to claiming.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events" style="background:var(--paper);">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Upcoming Events</div>
+      <h2>Upcoming Scholarship Events</h2>
+    </div>
+    <div class="events-grid" id="eventsGrid"></div>
+    <button class="btn btn-primary" data-lead="Events Register CTA" style="margin-top:24px;">Register for Free</button>
   </div>
 </section>
 
@@ -254,7 +324,7 @@
   <div class="wrap">
     <h2>The scholarship you need probably already exists. Let's go find it — together.</h2>
     <p>Free to search. Free to apply. Verified before you ever see it.</p>
-    <button class="btn btn-primary" data-scroll="#explore">Create your free profile</button>
+    <button class="btn btn-primary" data-lead="CTA Band">Get free scholarship guidance</button>
   </div>
 </div>
 
@@ -266,8 +336,9 @@
     </div>
     <div>
       <h5>For Students</h5>
-      <a href="#explore">Explore opportunities</a>
-      <a href="#dashboard">My dashboard</a>
+      <a href="#stages">Scholarships by stage</a>
+      <a href="#explore">Scholarship list</a>
+      <a href="#events">Events</a>
       <a href="#guidance">Mentorship</a>
       <a href="#guidance">Loan desk</a>
     </div>
@@ -289,13 +360,46 @@
       <button class="footlink" data-modal="privacy">Security &amp; privacy</button>
       <button class="footlink" data-modal="dpdp">Data protection (DPDP)</button>
       <button class="footlink" data-modal="contact">Contact us</button>
+      <h5 style="margin-top:20px;">Location</h5>
+      <span class="foot-loc">Bengaluru, Karnataka, India</span>
     </div>
   </div>
   <div class="wrap foot-bottom">
-    <span>© 2026 SCHOLARSHIPBUDDY · PROTOTYPE BUILD</span>
-    <span>DEMONSTRATION ONLY · NOT A LIVE SERVICE</span>
+    <span>© 2026 Scholarship Buddy. All Rights Reserved.</span>
+    <span>Helping students choose the right course, college, and scholarship.</span>
   </div>
 </footer>
+
+<!-- LEAD MODAL -->
+<div class="modal-overlay" id="leadOverlay" role="dialog" aria-modal="true" aria-labelledby="leadTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="leadClose" aria-label="Close">✕</button>
+    <span class="tag">Scholarship Buddy</span>
+    <h3 id="leadTitle">Get Scholarship Guidance</h3>
+    <p>Fill your details and our expert will contact you.</p>
+    <form class="lead-form" id="leadModalForm" data-source="CTA" novalidate>
+      <div class="form-row">
+        <input name="name" type="text" placeholder="Student Name" required maxlength="120">
+        <input name="mobile" type="tel" placeholder="Mobile Number" required inputmode="numeric" maxlength="15">
+      </div>
+      <input name="email" type="email" placeholder="Email Address" maxlength="200">
+      <div class="form-row">
+        <select name="stage">
+              <option value="">Select Education Stage</option>
+              <option>School</option>
+              <option>Pre-University</option>
+              <option>Graduate</option>
+              <option>Post Graduate</option>
+              <option>Abroad</option>
+        </select>
+        <input name="city" type="text" placeholder="City" maxlength="100">
+      </div>
+      <textarea name="need" rows="3" placeholder="Tell us your scholarship need (optional)" maxlength="1000"></textarea>
+      <button type="submit" class="btn btn-primary">Submit &amp; Get Guidance</button>
+      <p class="form-msg" role="status"></p>
+    </form>
+  </div>
+</div>
 
 <!-- MODAL -->
 <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
