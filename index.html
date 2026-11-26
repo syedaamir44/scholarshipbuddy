@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ScholarshipBuddy — Find the Funding. Finish the Journey.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top"><span class="mark">SB</span>ScholarshipBuddy</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#explore">Explore Opportunities</a>
+      <a href="#journey">How It Works</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#parents">For Parents</a>
+      <a href="#guidance">Guidance</a>
+      <button class="nav-cta" data-scroll="#explore">Get Started</button>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Built for students · trusted by parents</div>
+      <h1>You did the hard part.<br>Let's find the <em>funding.</em></h1>
+      <p class="lede">ScholarshipBuddy matches your profile to verified scholarships, fellowships, grants, loans and internships — in India and abroad — then helps you apply, track, and actually receive the money, without missing a single deadline.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-scroll="#explore">Find my scholarships</button>
+        <button class="btn btn-ghost" data-scroll="#journey">See how it works</button>
+      </div>
+      <div class="hero-meta">
+        <div><b>2,400+</b>verified opportunities</div>
+        <div><b>₹120Cr+</b>tracked in disbursements</div>
+        <div><b>School → PhD</b>every level covered</div>
+      </div>
+    </div>
+    <div class="matchcard">
+      <div class="matchcard-head">
+        <div>
+          <div class="name">Ananya's matches</div>
+          <div class="sub">B.TECH · CSE · KARNATAKA</div>
+        </div>
+        <div class="pct"><b>92%</b>profile match</div>
+      </div>
+      <div class="match-row">
+        <div class="dot done">✓</div>
+        <div class="txt"><div class="t">National Merit Scholarship</div><div class="s">Disbursed · ₹75,000</div></div>
+      </div>
+      <div class="match-row">
+        <div class="dot review">⏳</div>
+        <div class="txt"><div class="t">DAAD WISE Internship</div><div class="s">Under review</div></div>
+      </div>
+      <div class="match-row">
+        <div class="dot draft">✎</div>
+        <div class="txt"><div class="t">Fulbright-Nehru Fellowship</div><div class="s">Draft · 18 days left</div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="ledger">
+  <div class="wrap ledger-inner">
+    <div class="ledger-item"><div class="num">18</div><div class="lbl">Days to the nearest deadline</div></div>
+    <div class="ledger-item"><div class="num">6</div><div class="lbl">New matches this week</div></div>
+    <div class="ledger-item"><div class="num">4</div><div class="lbl">Documents ready to reuse</div></div>
+    <div class="ledger-item"><div class="num">96%</div><div class="lbl">Average provider trust score</div></div>
+  </div>
+</div>
+
+<!-- EXPLORE -->
+<section id="explore">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Two tiers, one search</div>
+      <h2>Scholarships in India. Fellowships across the world.</h2>
+      <p>National listings you can apply to right here, and global listings we track for you from first match to final decision — even when the actual form lives on the provider's own site.</p>
+    </div>
+    <div class="tier-tabs">
+      <button class="tier-tab active" data-tier="all">All Types</button>
+      <button class="tier-tab" data-tier="national">National (India)</button>
+      <button class="tier-tab" data-tier="global">Global</button>
+    </div>
+    <div class="chips">
+      <button class="chip active" data-chip="all">All disciplines</button>
+      <button class="chip" data-chip="engineering">Engineering</button>
+      <button class="chip" data-chip="medicine">Medicine</button>
+      <button class="chip" data-chip="arts">Arts &amp; Humanities</button>
+      <button class="chip" data-chip="research">Research/PhD</button>
+    </div>
+    <div class="opp-grid" id="oppGrid"></div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey" class="light-on-dark">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow journey-eyebrow">From draft to disbursed</div>
+      <h2>Four steps. No guesswork at any of them.</h2>
+      <p>Every application moves through the same tracked stages, so you always know exactly where things stand and what happens next.</p>
+    </div>
+    <div class="journey">
+      <div class="journey-step" data-step="1">
+        <div class="jnum">1</div>
+        <h4>Draft</h4>
+        <p>Reuse documents you've already uploaded — no digging through folders the night before a deadline.</p>
+      </div>
+      <div class="journey-step" data-step="2">
+        <div class="jnum">2</div>
+        <h4>Applied</h4>
+        <p>You get a confirmation the moment it's submitted. Reminders switch off; status alerts switch on.</p>
+      </div>
+      <div class="journey-step" data-step="3">
+        <div class="jnum">3</div>
+        <h4>Under Review</h4>
+        <p>See how long this provider usually takes to decide, so waiting doesn't feel like guessing.</p>
+      </div>
+      <div class="journey-step" data-step="4">
+        <div class="jnum">4</div>
+        <h4>Disbursed</h4>
+        <p>Amount, date, and reference number — logged clearly enough for you and your parents to see.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Your dashboard</div>
+      <h2>Every application, in one place — not eleven email threads.</h2>
+      <p>Documents on one side, live status on the other. Nothing falls through the cracks.</p>
+    </div>
+    <div class="dash">
+      <div class="dash-side">
+        <div class="who">Document Vault</div>
+        <div class="role">4 of 6 reusable</div>
+        <div class="vault-item"><span>10th &amp; 12th marksheets</span><span class="ok">✓ verified</span></div>
+        <div class="vault-item"><span>Income certificate</span><span class="ok">✓ verified</span></div>
+        <div class="vault-item"><span>ID proof</span><span class="ok">✓ verified</span></div>
+        <div class="vault-item"><span>Statement of purpose</span><span class="ok">✓ verified</span></div>
+        <div class="vault-item"><span>Recommendation letter</span><span class="warn">pending</span></div>
+        <div class="vault-item"><span>Passport copy</span><span class="warn">expires soon</span></div>
+      </div>
+      <div class="dash-main">
+        <h3>Ananya's applications</h3>
+        <div class="sub">3 active · 1 disbursed this term</div>
+        <div class="kanban">
+          <div class="kcol" data-col="draft"><h5>Draft</h5>
+            <div class="kcard"><div class="t">Fulbright-Nehru Fellowship</div><div class="d">Deadline in 18 days</div></div>
+          </div>
+          <div class="kcol" data-col="applied"><h5>Applied</h5>
+            <div class="kcard"><div class="t">Reliance Foundation UG</div><div class="d">Submitted Jun 12</div></div>
+          </div>
+          <div class="kcol" data-col="review"><h5>Under Review</h5>
+            <div class="kcard"><div class="t">DAAD WISE Internship</div><div class="d">Avg. review 21 days</div></div>
+          </div>
+          <div class="kcol" data-col="disbursed"><h5>Disbursed</h5>
+            <div class="kcard"><div class="t">National Merit Scholarship</div><div class="d">₹75,000 · Ref #NM-9042</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROVIDERS / TRUST -->
+<section id="providers" style="background:var(--paper);">
+  <div class="wrap trust-grid">
+    <div>
+      <div class="badge-circle">✓</div>
+      <h2 style="font-size:1.85rem; color:var(--navy);">We check every listing before you ever see it.</h2>
+      <p style="color:var(--muted); margin-top:12px; line-height:1.6;">No fake scholarships. No "processing fee" scams. Every provider is verified before their listing goes live, and every disbursement is tracked afterward.</p>
+    </div>
+    <ul class="trust-list">
+      <li><span class="n">01</span><span class="txt"><b>Verified before it's published</b><span>Every provider submits registration documents. Nothing goes live until our team checks it's real.</span></span></li>
+      <li><span class="n">02</span><span class="txt"><b>You always know who's reviewing you</b><span>Providers manage applicants directly, and status updates reach you the moment they happen.</span></span></li>
+      <li><span class="n">03</span><span class="txt"><b>Money is tracked, not just promised</b><span>We log whether an approved scholarship was actually disbursed — and show it, publicly.</span></span></li>
+      <li><span class="n">04</span><span class="txt"><b>Problems get flagged automatically</b><span>Approvals that never turn into payments are reviewed by our team, not left to chance.</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PARENTS -->
+<section id="parents" class="parents">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">For parents</div>
+      <h2>You're funding their future. You deserve to see how it works.</h2>
+      <p>These are the questions parents actually ask us — answered plainly, before you have to ask.</p>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-card">
+        <h4>Is this safe for our documents?</h4>
+        <p>Marksheets, income certificates and ID proof are encrypted and only shared with a provider your child chooses to apply to — never sold, never used for anything else.</p>
+      </div>
+      <div class="faq-card">
+        <h4>Does ScholarshipBuddy charge us anything?</h4>
+        <p>Browsing, matching, and applying are free for students. We never charge a fee to apply for a scholarship — and any provider that asks you for one gets reported and flagged.</p>
+      </div>
+      <div class="faq-card">
+        <h4>How do we know a scholarship is real?</h4>
+        <p>Every provider is verified before a listing goes live, and we publicly track whether approved scholarships actually get disbursed. See our full verification process above.</p>
+      </div>
+      <div class="faq-card">
+        <h4>What if a loan feels like the only option?</h4>
+        <p>Our loan desk shows partner-bank interest rates and terms side by side, so you can compare before deciding — with no pressure and no obligation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDANCE -->
+<section id="guidance">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Not eligible yet? Let's change that.</div>
+      <h2>Support that gets you to a stronger application.</h2>
+      <p>Mentors, loan comparisons, and skill courses that don't just teach — they unlock better matches.</p>
+    </div>
+    <div class="guide-grid">
+      <div class="guide-card">
+        <div class="icon">M</div>
+        <h4>1:1 Mentorship</h4>
+        <p>Book time with a mentor tagged for SOP review, interview prep, or loan guidance — rated by students like you.</p>
+        <button class="linklike" data-modal="mentors">Browse mentors →</button>
+      </div>
+      <div class="guide-card">
+        <div class="icon">L</div>
+        <h4>Education Loan Desk</h4>
+        <p>Compare partner-bank interest rates, collateral requirements, and moratorium periods side by side before you inquire.</p>
+        <button class="linklike" data-modal="loans">Compare loans →</button>
+      </div>
+      <div class="guide-card">
+        <div class="icon">C</div>
+        <h4>Eligibility-Boosting Courses</h4>
+        <p>Finish an IELTS or research-methods course and watch new, higher-value opportunities unlock in your matches.</p>
+        <button class="linklike" data-modal="courses">See courses →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="wrap">
+    <h2>The scholarship you need probably already exists. Let's go find it — together.</h2>
+    <p>Free to search. Free to apply. Verified before you ever see it.</p>
+    <button class="btn btn-primary" data-scroll="#explore">Create your free profile</button>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand" style="color:var(--paper-2); margin-bottom:14px;"><span class="mark">SB</span>ScholarshipBuddy</div>
+      <p style="max-width:260px; font-size:0.85rem; line-height:1.6; color:rgba(248,245,238,0.55);">One tracker for every scholarship, fellowship, grant, loan and internship you'll ever apply to — built for students, and built to be trusted by their parents.</p>
+    </div>
+    <div>
+      <h5>For Students</h5>
+      <a href="#explore">Explore opportunities</a>
+      <a href="#dashboard">My dashboard</a>
+      <a href="#guidance">Mentorship</a>
+      <a href="#guidance">Loan desk</a>
+    </div>
+    <div>
+      <h5>For Parents</h5>
+      <button class="footlink" data-modal="parent-safety">Is this safe for my child?</button>
+      <a href="#providers">How we verify listings</a>
+      <button class="footlink" data-modal="parent-fees">Any hidden fees?</button>
+      <button class="footlink" data-modal="contact">Talk to us</button>
+    </div>
+    <div>
+      <h5>For Providers</h5>
+      <button class="footlink" data-modal="post-listing">Post a scholarship</button>
+      <a href="#providers">Verification process</a>
+      <button class="footlink" data-modal="trust-score">Trust score explained</button>
+    </div>
+    <div>
+      <h5>Platform</h5>
+      <button class="footlink" data-modal="privacy">Security &amp; privacy</button>
+      <button class="footlink" data-modal="dpdp">Data protection (DPDP)</button>
+      <button class="footlink" data-modal="contact">Contact us</button>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 SCHOLARSHIPBUDDY · PROTOTYPE BUILD</span>
+    <span>DEMONSTRATION ONLY · NOT A LIVE SERVICE</span>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
