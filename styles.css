@@ -307,3 +307,22 @@ footer{background:var(--navy); color:rgba(248,245,238,0.62); padding:54px 0 28px
 .foot-loc{display:block; font-size:0.85rem; color:rgba(248,245,238,0.65); padding:5px 0;}
 .ledger-item .num{font-size:1.25rem;}
 @media (max-width:640px){ .ledger-item .num{font-size:1.05rem;} .stage-list-card, .lead-card{padding:18px;} }
+
+/* ---------- Logo + light nav ---------- */
+.nav{background:rgba(255,255,255,0.97); border-bottom:1px solid var(--line);}
+.brand-logo img{height:52px; width:auto; display:block;}
+.nav-links a, .nav-links button.navlink{color:var(--navy); opacity:0.9;}
+.nav-links a:hover{opacity:1; color:var(--marigold-dark);}
+.nav-cta{background:var(--marigold); color:var(--navy);}
+.nav-toggle{color:var(--navy);}
+@media (max-width:860px){
+  .nav-links{background:#fff; border-bottom:1px solid var(--line); box-shadow:0 12px 24px -16px rgba(30,58,95,0.3);}
+}
+@media (max-width:640px){ .brand-logo img{height:42px;} }
+@media (max-width:380px){ .brand-logo img{height:36px;} }
+.foot-logo{background:#fff; border-radius:10px; padding:10px 14px; display:inline-block; margin-bottom:14px;}
+.foot-logo img{height:48px; width:auto; display:block;}
+.nav-inner{padding-top:10px; padding-bottom:10px;}
+.brand-logo img{height:60px;}
+@media (max-width:640px){ .brand-logo img{height:46px;} }
+@media (max-width:380px){ .brand-logo img{height:42px;} }
